@@ -1,0 +1,8 @@
+{
+  "scope": "WAT 文本格式解析器，校验 S-表达式括号平衡、顶层 (module ...) 头与内部节计数。",
+  "domain": "合法空模块、带函数/导出模块、括号不匹配与非 module 顶层文本共 24 组解析用例。",
+  "mutant": [
+    "    if depth != 0 || max_depth == 0 {",
+    "    if max_depth == 0 {"
+  ]
+}
