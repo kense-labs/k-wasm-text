@@ -1,6 +1,6 @@
 # k-wasm-text
 
-K1044 · 文本指令解析 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1044 · 文本指令解析 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 WAT 文本格式解析器，校验 S-表达式括号平衡、顶层 (module ...) 头与内部节计数。
 
@@ -11,7 +11,7 @@ WAT 文本格式解析器，校验 S-表达式括号平衡、顶层 (module ...)
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import wasm_text;`：
 
 ```sh
-k add kense-labs/k-wasm-text --version "^0.1.0"
+k add kense-labs/k-wasm-text --version "^0.1.1"
 k lock
 k audit
 ```
