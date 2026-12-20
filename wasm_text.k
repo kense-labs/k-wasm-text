@@ -1,7 +1,7 @@
 namespace wasm_text;
 
 import std;
-import .internal.core;
+import .internal.wasm_text_core;
 
 struct WatAst {
     ok:        bool = false,
@@ -17,7 +17,7 @@ fn text_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn parse_wat(src: const u8[:]) -> WatAst {
-    if !core::starts_module(src) {
+    if !wasm_text_core::starts_module(src) {
         return WatAst { ok: false, rc: 1, .. };
     }
     var depth:     i64 = 0;
