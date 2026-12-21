@@ -10,13 +10,13 @@ struct WatAst {
     max_depth: i64  = 0,
 }
 
-fn text_diagnostic(rc: i64) -> const u8[:] {
+inline fn text_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "WAT source must begin with (module"; }
     return "unbalanced S-expression parentheses in WAT";
 }
 
-fn parse_wat(src: const u8[:]) -> WatAst {
+inline fn parse_wat(src: const u8[:]) -> WatAst {
     if !wasm_text_core::starts_module(src) {
         return WatAst { ok: false, rc: 1, .. };
     }
